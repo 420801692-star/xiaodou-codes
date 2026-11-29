@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-11-29 08:45 北京时间",
-  "lastSinceId": "2126836549014933668",
+  "lastUpdated": "2026-11-29 19:06 北京时间",
+  "lastSinceId": "2126994675026350394",
   "codes": [
+    {
+      "code": "M-SEL2YL",
+      "postId": "2126992903906152806",
+      "author": "syngji245370",
+      "postUrl": "https://x.com/syngji245370/status/2126992903906152806",
+      "postedAt": "2026-11-29 18:53:20 北京时间",
+      "postedAtUtc": "2026-11-29T10:53:20.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "officialUrl": "https://activity.doubao.com/ug/invite-share/M-SEL2YL",
+      "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-SEL2YL",
+      "expires": "2026-12-01 18:21"
+    },
+    {
+      "code": "SEL2YL",
+      "postId": "2126992903906152806",
+      "author": "syngji245370",
+      "postUrl": "https://x.com/syngji245370/status/2126992903906152806",
+      "postedAt": "2026-11-29 18:53:20 北京时间",
+      "postedAtUtc": "2026-11-29T10:53:20.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-01 18:21"
+    },
     {
       "code": "KCKAT2",
       "postId": "2126836549014933668",
@@ -495,8 +519,8 @@
       "postUrl": "https://x.com/peng_xun/status/2126242317350944792",
       "postedAt": "2026-11-27 17:10:46 北京时间",
       "postedAtUtc": "2026-11-27T09:10:46.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 1,
+      "status": "maybe_used",
       "officialUrl": "https://activity.doubao.com/ug/invite-share/M-Z5U953",
       "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-Z5U953",
       "expires": "2026-11-29 17:01"
@@ -508,8 +532,8 @@
       "postUrl": "https://x.com/peng_xun/status/2126242317350944792",
       "postedAt": "2026-11-27 17:10:46 北京时间",
       "postedAtUtc": "2026-11-27T09:10:46.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 1,
+      "status": "maybe_used",
       "expires": "2026-11-29 17:01"
     },
     {
