@@ -1,7 +1,78 @@
 {
-  "lastUpdated": "2026-11-29 19:51 北京时间",
-  "lastSinceId": "2127005901605540021",
+  "lastUpdated": "2026-11-29 20:01 北京时间",
+  "lastSinceId": "2127008758333386783",
   "codes": [
+    {
+      "code": "NUUUMW",
+      "postId": "2127008758333386783",
+      "author": "SimonTheWeen",
+      "postUrl": "https://x.com/SimonTheWeen/status/2127008758333386783",
+      "postedAt": "2026-11-29 19:56:20 北京时间",
+      "postedAtUtc": "2026-11-29T11:56:20.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-01 19:55"
+    },
+    {
+      "code": "AB88K6",
+      "postId": "2127008421312659729",
+      "author": "2363yzzy",
+      "postUrl": "https://x.com/2363yzzy/status/2127008421312659729",
+      "postedAt": "2026-11-29 19:55:00 北京时间",
+      "postedAtUtc": "2026-11-29T11:55:00.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
+    {
+      "code": "TLMCFN",
+      "postId": "2127008421312659729",
+      "author": "2363yzzy",
+      "postUrl": "https://x.com/2363yzzy/status/2127008421312659729",
+      "postedAt": "2026-11-29 19:55:00 北京时间",
+      "postedAtUtc": "2026-11-29T11:55:00.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
+    {
+      "code": "T8H6GV",
+      "postId": "2127008421312659729",
+      "author": "2363yzzy",
+      "postUrl": "https://x.com/2363yzzy/status/2127008421312659729",
+      "postedAt": "2026-11-29 19:55:00 北京时间",
+      "postedAtUtc": "2026-11-29T11:55:00.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
+    {
+      "code": "T5Q7RX",
+      "postId": "2127008421312659729",
+      "author": "2363yzzy",
+      "postUrl": "https://x.com/2363yzzy/status/2127008421312659729",
+      "postedAt": "2026-11-29 19:55:00 北京时间",
+      "postedAtUtc": "2026-11-29T11:55:00.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
+    {
+      "code": "Q7SECC",
+      "postId": "2127008421312659729",
+      "author": "2363yzzy",
+      "postUrl": "https://x.com/2363yzzy/status/2127008421312659729",
+      "postedAt": "2026-11-29 19:55:00 北京时间",
+      "postedAtUtc": "2026-11-29T11:55:00.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
+    {
+      "code": "GUHI2M",
+      "postId": "2127008421312659729",
+      "author": "2363yzzy",
+      "postUrl": "https://x.com/2363yzzy/status/2127008421312659729",
+      "postedAt": "2026-11-29 19:55:00 北京时间",
+      "postedAtUtc": "2026-11-29T11:55:00.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
     {
       "code": "UDSW4H",
       "postId": "2127005871423246801",
@@ -9,8 +80,8 @@
       "postUrl": "https://x.com/xiaoobtc/status/2127005871423246801",
       "postedAt": "2026-11-29 19:44:52 北京时间",
       "postedAtUtc": "2026-11-29T11:44:52.000Z",
-      "replyCount": 0,
-      "status": "maybe_available"
+      "replyCount": 3,
+      "status": "maybe_used"
     },
     {
       "code": "7ZS5KH",
