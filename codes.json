@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-11-29 19:36 北京时间",
-  "lastSinceId": "2127002287541497938",
+  "lastUpdated": "2026-11-29 19:46 北京时间",
+  "lastSinceId": "2127005021514694864",
   "codes": [
+    {
+      "code": "7ZS5KH",
+      "postId": "2127005002468303032",
+      "author": "xxxdemo9",
+      "postUrl": "https://x.com/xxxdemo9/status/2127005002468303032",
+      "postedAt": "2026-11-29 19:41:25 北京时间",
+      "postedAtUtc": "2026-11-29T11:41:25.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
     {
       "code": "M-UCVQRX",
       "postId": "2127001135903113704",
@@ -9,7 +19,7 @@
       "postUrl": "https://x.com/Pei33f/status/2127001135903113704",
       "postedAt": "2026-11-29 19:26:03 北京时间",
       "postedAtUtc": "2026-11-29T11:26:03.000Z",
-      "replyCount": 1,
+      "replyCount": 0,
       "status": "maybe_used",
       "officialUrl": "https://activity.doubao.com/ug/invite-share/M-UCVQRX",
       "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-UCVQRX",
@@ -22,7 +32,7 @@
       "postUrl": "https://x.com/Pei33f/status/2127001135903113704",
       "postedAt": "2026-11-29 19:26:03 北京时间",
       "postedAtUtc": "2026-11-29T11:26:03.000Z",
-      "replyCount": 1,
+      "replyCount": 0,
       "status": "maybe_used",
       "expires": "2026-12-01 10:44"
     },
