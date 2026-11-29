@@ -1,7 +1,31 @@
 {
-  "lastUpdated": "2026-11-29 22:46 北京时间",
-  "lastSinceId": "2127050421814612180",
+  "lastUpdated": "2026-11-29 22:51 北京时间",
+  "lastSinceId": "2127051450308350248",
   "codes": [
+    {
+      "code": "M-8QB7UL",
+      "postId": "2127051197945430315",
+      "author": "lidanzzz",
+      "postUrl": "https://x.com/lidanzzz/status/2127051197945430315",
+      "postedAt": "2026-11-29 22:44:58 北京时间",
+      "postedAtUtc": "2026-11-29T14:44:58.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "officialUrl": "https://activity.doubao.com/ug/invite-share/M-8QB7UL",
+      "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-8QB7UL",
+      "expires": "2026-12-01 22:38"
+    },
+    {
+      "code": "8QB7UL",
+      "postId": "2127051197945430315",
+      "author": "lidanzzz",
+      "postUrl": "https://x.com/lidanzzz/status/2127051197945430315",
+      "postedAt": "2026-11-29 22:44:58 北京时间",
+      "postedAtUtc": "2026-11-29T14:44:58.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-01 22:38"
+    },
     {
       "code": "M-ZZ9GA9",
       "postId": "2127050421814612180",
@@ -9,8 +33,8 @@
       "postUrl": "https://x.com/AIDREAMMAN/status/2127050421814612180",
       "postedAt": "2026-11-29 22:41:53 北京时间",
       "postedAtUtc": "2026-11-29T14:41:53.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 2,
+      "status": "maybe_used",
       "officialUrl": "https://activity.doubao.com/ug/invite-share/M-ZZ9GA9",
       "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-ZZ9GA9",
       "expires": "2026-12-01 22:18"
@@ -22,8 +46,8 @@
       "postUrl": "https://x.com/AIDREAMMAN/status/2127050421814612180",
       "postedAt": "2026-11-29 22:41:53 北京时间",
       "postedAtUtc": "2026-11-29T14:41:53.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 2,
+      "status": "maybe_used",
       "expires": "2026-12-01 22:18"
     },
     {
