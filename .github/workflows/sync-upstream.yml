@@ -1,0 +1,32 @@
+name: Sync codes.json from upstream
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import codes.json from upstream
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --no-tags --depth=1 https://github.com/good1uck/xiaodou-codes.git main
+          git checkout FETCH_HEAD -- codes.json
+          if git diff --quiet -- codes.json; then
+            echo "no change"
+            exit 0
+          fi
+          git add codes.json
+          git commit -m "chore: sync codes.json from upstream"
+          git push
