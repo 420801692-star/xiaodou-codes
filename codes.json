@@ -1,7 +1,161 @@
 {
-  "lastUpdated": "2026-11-30 23:31 北京时间",
-  "lastSinceId": "2127423161914511585",
+  "lastUpdated": "2026-12-01 14:41 北京时间",
+  "lastSinceId": "2127650936403452396",
   "codes": [
+    {
+      "code": "M-VYUW3C",
+      "postId": "2127649512789590173",
+      "author": "David_Apple_",
+      "postUrl": "https://x.com/David_Apple_/status/2127649512789590173",
+      "postedAt": "2026-12-01 14:22:28 北京时间",
+      "postedAtUtc": "2026-12-01T06:22:28.000Z",
+      "replyCount": 1,
+      "status": "maybe_used",
+      "officialUrl": "https://activity.doubao.com/ug/invite-share/M-VYUW3C",
+      "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-VYUW3C"
+    },
+    {
+      "code": "H3XXM7",
+      "postId": "2127628447589568683",
+      "author": "jionghuizhang",
+      "postUrl": "https://x.com/jionghuizhang/status/2127628447589568683",
+      "postedAt": "2026-12-01 12:58:45 北京时间",
+      "postedAtUtc": "2026-12-01T04:58:45.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
+    {
+      "code": "NFDJMU",
+      "postId": "2127613517595599016",
+      "author": "bikang6280",
+      "postUrl": "https://x.com/bikang6280/status/2127613517595599016",
+      "postedAt": "2026-12-01 11:59:26 北京时间",
+      "postedAtUtc": "2026-12-01T03:59:26.000Z",
+      "replyCount": 1,
+      "status": "maybe_used",
+      "expires": "2026-12-03 11:42"
+    },
+    {
+      "code": "UUXQZ7",
+      "postId": "2127611614866346023",
+      "author": "y8367957449401",
+      "postUrl": "https://x.com/y8367957449401/status/2127611614866346023",
+      "postedAt": "2026-12-01 11:51:52 北京时间",
+      "postedAtUtc": "2026-12-01T03:51:52.000Z",
+      "replyCount": 1,
+      "status": "maybe_used",
+      "expires": "2026-12-03 11:48"
+    },
+    {
+      "code": "M-UWDS9L",
+      "postId": "2127611179464081639",
+      "author": "PseudoGasby",
+      "postUrl": "https://x.com/PseudoGasby/status/2127611179464081639",
+      "postedAt": "2026-12-01 11:50:08 北京时间",
+      "postedAtUtc": "2026-12-01T03:50:08.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "officialUrl": "https://activity.doubao.com/ug/invite-share/M-UWDS9L",
+      "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-UWDS9L",
+      "expires": "2026-12-02 22:55"
+    },
+    {
+      "code": "UWDS9L",
+      "postId": "2127611179464081639",
+      "author": "PseudoGasby",
+      "postUrl": "https://x.com/PseudoGasby/status/2127611179464081639",
+      "postedAt": "2026-12-01 11:50:08 北京时间",
+      "postedAtUtc": "2026-12-01T03:50:08.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-02 22:55"
+    },
+    {
+      "code": "HERMES",
+      "postId": "2127609566032695718",
+      "author": "KhoaMinh88704",
+      "postUrl": "https://x.com/KhoaMinh88704/status/2127609566032695718",
+      "postedAt": "2026-12-01 11:43:44 北京时间",
+      "postedAtUtc": "2026-12-01T03:43:44.000Z",
+      "replyCount": 2,
+      "status": "maybe_used"
+    },
+    {
+      "code": "MDSLHC",
+      "postId": "2127609394854838688",
+      "author": "DeSantaArthur1",
+      "postUrl": "https://x.com/DeSantaArthur1/status/2127609394854838688",
+      "postedAt": "2026-12-01 11:43:03 北京时间",
+      "postedAtUtc": "2026-12-01T03:43:03.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
+    {
+      "code": "ESJX5V",
+      "postId": "2127564045108818423",
+      "author": "zaraxxxra",
+      "postUrl": "https://x.com/zaraxxxra/status/2127564045108818423",
+      "postedAt": "2026-12-01 08:42:51 北京时间",
+      "postedAtUtc": "2026-12-01T00:42:51.000Z",
+      "replyCount": 1,
+      "status": "maybe_used",
+      "expires": "2026-12-03 18:29"
+    },
+    {
+      "code": "KCQU6J",
+      "postId": "2127560839591063783",
+      "author": "shension",
+      "postUrl": "https://x.com/shension/status/2127560839591063783",
+      "postedAt": "2026-12-01 08:30:06 北京时间",
+      "postedAtUtc": "2026-12-01T00:30:06.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-02 18:00"
+    },
+    {
+      "code": "8A9GKS",
+      "postId": "2127560502280949934",
+      "author": "tangchen1232",
+      "postUrl": "https://x.com/tangchen1232/status/2127560502280949934",
+      "postedAt": "2026-12-01 08:28:46 北京时间",
+      "postedAtUtc": "2026-12-01T00:28:46.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-03 08:18"
+    },
+    {
+      "code": "QQC3QH",
+      "postId": "2127487585224413656",
+      "author": "menmer0859",
+      "postUrl": "https://x.com/menmer0859/status/2127487585224413656",
+      "postedAt": "2026-12-01 03:39:01 北京时间",
+      "postedAtUtc": "2026-11-30T19:39:01.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-03 03:38"
+    },
+    {
+      "code": "58HC43",
+      "postId": "2127442413346267163",
+      "author": "LuckSun09",
+      "postUrl": "https://x.com/LuckSun09/status/2127442413346267163",
+      "postedAt": "2026-12-01 00:39:31 北京时间",
+      "postedAtUtc": "2026-11-30T16:39:31.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-02 09:28"
+    },
+    {
+      "code": "R5WWJT",
+      "postId": "2127438275610869785",
+      "author": "nowXono",
+      "postUrl": "https://x.com/nowXono/status/2127438275610869785",
+      "postedAt": "2026-12-01 00:23:05 北京时间",
+      "postedAtUtc": "2026-11-30T16:23:05.000Z",
+      "replyCount": 3,
+      "status": "maybe_used",
+      "expires": "2026-12-03 00:21"
+    },
     {
       "code": "B56B5V",
       "postId": "2127423161914511585",
@@ -307,8 +461,8 @@
       "postUrl": "https://x.com/yscyao/status/2127252845779206149",
       "postedAt": "2026-11-30 12:06:15 北京时间",
       "postedAtUtc": "2026-11-30T04:06:15.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 1,
+      "status": "maybe_used",
       "expires": "2026-12-02 05:55"
     },
     {
